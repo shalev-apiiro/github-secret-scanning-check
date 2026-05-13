@@ -1,0 +1,5 @@
+echo "AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE" > leak.txt
+echo "AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY" >> leak.txt
+git add leak.txt
+git commit -m "leak"
+git push
